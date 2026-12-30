@@ -2,6 +2,10 @@
 
 CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desarrollado por Manuel Eduardo Pabón Rodrigo con Python, Streamlit, SQLite y pandas.
 
+![Tablero de ventas con doce oportunidades agrupadas en prospección, diagnóstico, cotización y negociación](Docs/capturas/pipeline.png)
+
+*Pipeline de ventas con datos ficticios. Cada columna muestra el número de oportunidades y su valor total en USD.*
+
 ## Por qué lo desarrollé
 
 Desarrollé este CRM como parte de mi trabajo en Solidem. En ese momento llevábamos el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
@@ -12,9 +16,54 @@ Por ejemplo, después de enviar una cotización podemos registrar el contacto en
 
 Esta edición pública permite adaptar la marca y las categorías a otros negocios. Cada instalación guarda sus datos localmente. No hay sincronización automática entre equipos.
 
-## Cómo funciona
+## Recorrido por el CRM
 
-El flujo empieza con una consulta o una cuenta. Desde la ficha puedes registrar contactos, abrir oportunidades, programar tareas y consultar el historial. El tablero agrupa las oportunidades por etapa y muestra el importe de cada columna. Al completar una tarea se registra la actividad en la bitácora.
+Las capturas muestran una misma cartera ficticia de 14 cuentas. Abre cada sección para ver cómo se organiza el trabajo desde la primera consulta hasta el reporte de ventas.
+
+<details>
+<summary><strong>Inicio · ¿Qué necesita atención hoy?</strong></summary>
+
+El panel reúne los indicadores de ventas y separa los seguimientos vencidos de los compromisos de hoy y de los próximos siete días.
+
+![Resumen de ventas, pronóstico ponderado y agenda de seguimiento](Docs/capturas/inicio.png)
+
+</details>
+
+<details>
+<summary><strong>Clientes · Consultar el historial de una cuenta</strong></summary>
+
+Busca por empresa, contacto, correo o teléfono. El directorio resume los proyectos, las actividades y las tareas pendientes de cada cuenta. Pulsa su nombre para abrir la ficha.
+
+![Directorio de clientes con filtros por tipo de cuenta y origen del contacto](Docs/capturas/clientes.png)
+
+</details>
+
+<details>
+<summary><strong>Bitácora · Revisar la actividad comercial</strong></summary>
+
+Filtra las interacciones por periodo, cliente o acción. En este ejemplo, el equipo registró 42 actividades con 14 clientes durante diciembre.
+
+![Resumen mensual con gráficas de actividades por acción y por día](Docs/capturas/bitacora.png)
+
+</details>
+
+<details>
+<summary><strong>Tareas · Programar el siguiente contacto</strong></summary>
+
+La agenda vincula cada pendiente con su cuenta y oportunidad. Al completar una tarea, el CRM registra la actividad en la bitácora.
+
+![Agenda con tareas vencidas, prioridades y fechas de seguimiento](Docs/capturas/tareas.png)
+
+</details>
+
+<details>
+<summary><strong>Reportes · Preparar una revisión de ventas</strong></summary>
+
+Descarga el libro completo de Excel o elige las columnas que necesitas y revisa una vista previa antes de exportar.
+
+![Centro de reportes con selección de columnas y vista previa del directorio](Docs/capturas/exportar.png)
+
+</details>
 
 ## Inicio rápido
 
