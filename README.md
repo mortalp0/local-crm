@@ -1,6 +1,12 @@
-# CRM Local
+# CRM Local · v3.9.0
 
 CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desarrollado por Manuel Eduardo Pabón Rodrigo con Python, Streamlit, SQLite y pandas.
+
+**[Probar la demo interactiva →](https://rawcdn.githack.com/mortalp0/local-crm/00876ed5c6d20ebd2182f81946eb94b99fed0393/index.html)** · [Decisiones de diseño](Docs/DECISIONS.md) · [Historial de versiones](Docs/CHANGELOG.md)
+
+La demo abre en el navegador sin cuenta ni instalación. Si raw.githack muestra el aviso de contenido externo, pulsa **Open the page**. Usa solo datos ficticios. Los cambios quedan en tu pestaña y se descartan al recargar.
+
+**Prueba en un minuto** · En el tablero, cambia *Diseño de catálogo* a *Ganada* y observa cómo cambian los importes. Después completa una tarea y busca el seguimiento en *Bitácora*. Pulsa **Reiniciar** para volver a la cartera de las capturas.
 
 ![Tablero de ventas con doce oportunidades agrupadas en prospección, diagnóstico, cotización y negociación](Docs/capturas/pipeline.png)
 
@@ -8,7 +14,7 @@ CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desa
 
 ## Por qué lo desarrollé
 
-Desarrollé este CRM durante mi trabajo en Solidem. En un principio llevába el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
+Desarrollé este CRM durante mi trabajo en Solidem. En un principio llevaba el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
 
 Quería organizar la información en mi propia computadora, siguiendo el modelo comercial y el flujo de trabajo que me enseñaron. Dividí la aplicación en módulos y diseñé una interfaz más visual para que fuera fácil pasar del panorama general de las ventas al detalle de una conversación.
 
@@ -65,7 +71,21 @@ Descarga el libro completo de Excel o elige las columnas que necesitas y revisa 
 
 </details>
 
-## Inicio rápido
+## Evolución del proyecto
+
+| Etapa | Qué cambió |
+|---|---|
+| v2.4–v2.10 | Pasé de una primera aplicación funcional a separar cuentas y contactos, modularizar el código y validar las importaciones. |
+| v3.0–v3.1.1 | Reorganicé el tablero por etapas y conecté las tareas con la bitácora para evitar registros duplicados. |
+| v3.2.0–v3.7.2 | Incorporé el contacto y proyecto de cada seguimiento, consultas sin identificar, clasificación de actividades y navegación continua por el directorio. |
+| v3.8.0–v3.9.0 | Preparé la edición pública de marca blanca y una demo interactiva con la misma cartera ficticia de las capturas. |
+
+- [Decisiones comerciales y técnicas](Docs/DECISIONS.md) explica qué problemas motivaron cada cambio y qué sigue pendiente.
+- [Arquitectura](Docs/ARCHITECTURE.md) compara la aplicación local en Python y SQLite con la demo web en JavaScript. La demo cubre los flujos principales. El calendario, la importación, Excel y los respaldos pertenecen a la aplicación local.
+- [Historial de versiones](Docs/CHANGELOG.md) reúne los hitos internos y las entregas públicas.
+- [Versionado y pruebas](Docs/VERSIONING.md) incluye un caso reproducible para verificar la demo.
+
+## Inicio rápido · aplicación local
 
 Desde la raíz del proyecto con Python 3.12 en Windows, ejecuta en PowerShell
 
@@ -102,4 +122,3 @@ Desde Local ejecuta `..\.venv\Scripts\python.exe -B -m unittest discover -s test
 ## Licencia
 
 [MIT](LICENSE) · © 2026 Manuel Eduardo Pabón Rodrigo
-

@@ -39,7 +39,7 @@ with (Path(__file__).resolve().parents[2] / "marca.toml").open("rb") as archivo:
     marca = tomllib.load(archivo)
 APP_NAME = marca["nombre"]
 APP_SUBTITLE = marca["subtitulo"]
-APP_VERSION = "v3.8.0"
+APP_VERSION = "v3.9.0"
 
 AUTOR_PROYECTO = "Ing. Manuel Eduardo Pabón Rodrigo"
 USO_PROYECTO = "CRM personalizable"
