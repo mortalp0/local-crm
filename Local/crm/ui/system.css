@@ -1,0 +1,123 @@
+.stApp{--ink:#102e44;--sub:#49677c;--card:white;--edge:#dfe8f0;--soft:#edf4f9;--action:#00638b;background:#f4f7fb}
+.stApp :is(p,h1,h2,h3,h4,h5,h6,button,input,textarea,[data-baseweb=select]){font-family:Inter,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+[data-testid=stMainBlockContainer]{padding:3.8rem clamp(1rem,2.9vw,3rem) 3rem;max-width:1590px}
+[data-testid=stMain] [data-testid=stVerticalBlock]{gap:.83rem}
+[data-testid=stMain] :is(h2,h3){font-size:20px;line-height:1.24;padding:.35rem 0;color:var(--ink)}
+[data-testid=stMain] :is(h4,h5,h6){font-size:16px;padding:.4rem 0;color:var(--ink)}
+[data-testid=stMain] hr{margin:.25rem 0;border-color:var(--edge)}
+[data-testid=stMain] [data-testid=stCaptionContainer] p{color:var(--sub);font-size:13px}
+[data-testid=stMain] [data-testid=stWidgetLabel] p{font-weight:550;font-size:14px;color:var(--ink)}
+.crm-header{margin-bottom:.85rem!important;background:linear-gradient(106deg,#032940,#06496c 72%,#007e8b);padding:1.05rem 1.35rem;margin-bottom:.12rem;border-radius:16px}
+.crm-header h1{font-size:27px;letter-spacing:-.035em}
+.crm-header p{margin-top:.2rem;font-size:14px}
+.crm-header .crm-eyebrow{display:none}
+.crm-header-logo{padding:5px 10px}
+.crm-header-logo img{height:28px}
+section[data-testid=stSidebar]{background:linear-gradient(170deg,#032940 55%,#063753)}
+section[data-testid=stSidebar] [data-testid=stSidebarUserContent]{padding:0 1.1rem 1rem}
+section[data-testid=stSidebar] .stButton button,section[data-testid=stSidebar] [data-testid=stPopover] button{justify-content:flex-start!important;text-align:left!important;padding-left:15px;min-height:38px;border-radius:9px}
+section[data-testid=stSidebar] .stButton button>div{justify-content:flex-start!important;text-align:left!important}
+section[data-testid=stSidebar] [data-testid=stPopover] button,section[data-testid=stSidebar] .stButton button:has(kbd){background:#ffffff0e;border:1px solid #ffffff28}
+section[data-testid=stSidebar] .stButton button[kind=primary]{background:#075a79;box-shadow:inset 3px 0 #3cf1df}
+section[data-testid=stSidebar] .stButton button p{font-size:14px;text-align:left}
+.crm-nav-group{font-size:10.5px;color:#99c9dd!important;letter-spacing:.14em;margin:0;padding-top:.7rem;padding-bottom:.55rem;line-height:1.25}
+div[data-testid=stMetric]{padding:.9rem 1rem;min-height:100px;border-radius:13px;background:var(--card);border:1px solid var(--edge);box-shadow:0 3px 10px #03294006}
+div[data-testid=stMetricValue]{font-size:clamp(1.05rem,1.65vw,1.85rem);letter-spacing:-.035em;color:var(--ink)}
+div[data-testid=stMetricLabel] p{color:var(--sub);font-size:13px}
+[data-testid=stColumn]:nth-child(2) [data-testid=stMetric]:before{background:#7251be}
+[data-testid=stColumn]:nth-child(3) [data-testid=stMetric]:before{background:#16875d}
+[data-testid=stColumn]:nth-child(4) [data-testid=stMetric]:before{background:#04859b}
+[data-testid=stMain] :is(button,input,textarea,select):focus-visible,.plot:focus-visible{outline:3px solid #0fb1f1;outline-offset:2px}
+[data-testid=stMain] [data-testid=stFileUploaderDropzone]{border:2px dashed #83b9ce;border-radius:15px;min-height:90px}
+[data-testid=stMain] [data-testid=stFileUploaderDropzone]:hover{border-color:#0083ab}
+[data-testid=stMain] button[kind*=primary]{background:#075a8b;border-color:#075a8b}
+[data-testid=stMain] button[kind*=primary]:hover{background:#05486f}
+.plot,.calendar,.event{background:var(--card);color:var(--ink);border:1px solid var(--edge);box-shadow:0 3px 10px #03294006;border-radius:14px;font:14px/1.4 Inter,"Segoe UI",sans-serif}
+.plot{padding:14px 18px;overflow:auto;scrollbar-width:thin}
+.bar{display:grid;grid-template-columns:1fr auto;align-items:end;gap:5px 12px;padding:5px 0 7px}
+.bar span{color:var(--sub);overflow-wrap:anywhere;font-size:13px}.bar b{font-variant-numeric:tabular-nums;font-size:13px}
+.bar i,.bar em{display:block;height:7px;border-radius:6px}.bar i{grid-column:1/-1;background:var(--soft)}.bar em{transform-origin:left}
+.event{padding:11px 14px;border-left:3px solid #009eac;border-radius:0 12px 12px 0;overflow-wrap:anywhere}
+/* La primera celda contiene el registro. Los botones conservan el mismo ancho. */
+[data-testid=stMain] [class*="st-key-fila_crm_"]{
+  --control:36px;align-items:center;gap:4px;flex-wrap:nowrap;
+  padding:9px 10px 9px 14px;border:1px solid var(--edge);border-radius:12px;
+  background:var(--card);box-sizing:border-box
+}
+[data-testid=stMain] [class*="st-key-fila_crm_"] > [data-testid=stLayoutWrapper]:first-child{flex:1 1 0;min-width:0;margin-right:6px}
+[data-testid=stMain] [class*="st-key-fila_crm_"] [data-testid=stVerticalBlock]{gap:3px;min-width:0}
+[data-testid=stMain] [class*="st-key-fila_crm_"] [data-testid=stText]{font:600 14px/1.45 Inter,"Segoe UI",sans-serif;color:var(--ink);overflow-wrap:anywhere}
+[data-testid=stMain] [class*="st-key-fila_crm_"] [data-testid=stText] span{color:inherit;font:inherit}
+[data-testid=stMain] [class*="st-key-fila_crm_"] [data-testid=stMarkdownContainer]:has(.alerta-caja,h3){margin-bottom:0}
+[data-testid=stMain] [data-testid=stCaptionContainer] p{opacity:1}
+[data-testid=stMain] [class*="st-key-fila_crm_"] [data-testid=stCaptionContainer]{opacity:1;color:var(--sub);line-height:1.4}
+[data-testid=stMain] [class*="st-key-fila_crm_"] :is(.event,.alerta-caja){
+  padding:2px 4px 2px 12px;margin:0;border:0;border-radius:0;border-left:3px solid #009eac;
+  box-shadow:none;transform:none;overflow-wrap:anywhere
+}
+[class*="st-key-fila_crm_"] .event small{display:block;margin:0 0 3px}
+[class*="st-key-fila_crm_"] .alerta-sub{font-size:13px;margin-top:3px;line-height:1.4}
+[data-testid=stMain] [class*="st-key-fila_crm_"] :is(button[kind=tertiary],button[data-testid=stPopoverButton]){
+  display:inline-flex;justify-content:center;align-items:center;
+  width:var(--control);height:var(--control);min-height:var(--control);padding:0;
+  border:none;border-radius:9px;color:var(--sub);background:transparent;box-shadow:none
+}
+[class*="st-key-fila_crm_"] [data-testid=stPopoverButton] div[aria-hidden=true]{display:none}
+[class*="st-key-fila_crm_"] [data-testid=stIconMaterial]{font-size:18px}
+[data-testid=stMain] [class*="st-key-fila_crm_"] button:disabled{opacity:.36;cursor:not-allowed}
+[data-testid=stMain] [class*="st-key-fila_crm_"] button:enabled:is(:hover,:focus-visible){
+  color:var(--action);background:var(--soft);box-shadow:none;transform:none
+}
+[data-testid=stMain] [class*="st-key-fila_crm_"] :is([class*="_eliminar"],[class*="st-key-delete_task_"]) button:enabled:is(:hover,:focus-visible){
+  color:#c6323e;background:#fdebed
+}
+[data-testid=stMain] [class*="st-key-fila_crm_directorio_"] [class*="st-key-abrir_cuenta_"] button[kind=tertiary]{
+  justify-content:flex-start;width:100%;height:auto;min-height:26px;
+  text-align:left;color:var(--action);background:transparent;border-radius:4px
+}
+[class*="st-key-abrir_cuenta_"] button p{font-size:15px;font-weight:600;overflow-wrap:anywhere}
+[class*="st-key-abrir_cuenta_"] button:is(:hover,:focus-visible) p{text-decoration:underline}
+[data-testid=stMain] :is([class*="st-key-paginas_crm_"],.st-key-accesos_crm,.st-key-frecuentes_crm){gap:8px}
+[data-testid=stMain] [class*="st-key-paginas_crm_"] button{padding:0;width:36px;min-height:36px}
+/* Los dos botones del editor rápido permanecen juntos incluso en móvil. */
+[class*="st-key-editor_categoria_"] [data-testid=stHorizontalBlock]{
+  display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:end
+}
+[class*="st-key-editor_categoria_"] [data-testid=stColumn]{width:auto;min-width:0}
+@media(max-width:1050px){
+  .st-key-accesos_crm kbd{display:none}
+}
+@media(max-width:600px),(min-width:769px) and (max-width:885px){
+  [class*="st-key-editor_categoria_"] [data-testid=stColumn]:first-child{grid-column:1/-1}
+  [class*="st-key-editor_categoria_"] [data-testid=stColumn]:nth-child(2){grid-column:2}
+  [data-testid=stMain] [class*="st-key-fila_crm_"]{
+    --control:40px;flex-wrap:wrap;justify-content:flex-end;gap:4px;padding:10px 10px 4px
+  }
+  [data-testid=stMain] [class*="st-key-fila_crm_"] > [data-testid=stLayoutWrapper]:first-child{
+    flex:0 0 100%;margin:0
+  }
+  [data-testid=stMain] .st-key-accesos_crm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .st-key-accesos_crm :is([data-testid=stElementContainer],.stButton,button){width:100%}
+}
+.event small{color:var(--sub);margin-right:12px}.event div{padding-top:3px;color:var(--sub)}
+.links a{color:var(--action);font-weight:600;font-size:14px}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--edge);overflow:hidden}
+.calendar>*{padding:9px;background:var(--card);min-width:0}
+.calendar div{min-height:66px}.calendar b{color:var(--sub);font-size:12px}.calendar strong{display:block;font-size:12px;color:var(--action)}
+.calendar .outside{background:var(--soft)}.calendar .today{box-shadow:inset 0 0 0 2px #078ea3}
+.kanban-col-header{background:#075a8b!important}
+[data-testid=stMain] [data-testid=stTabs] [role=tablist]{overflow-x:auto}
+@media(prefers-reduced-motion:no-preference){
+@keyframes unfold{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.bar em{animation:unfold .48s cubic-bezier(.2,.7,.2,1)}
+.event,[data-testid=stAlert],[role=dialog],[role=tabpanel]:not([hidden]){animation:enterCRM .22s ease-out}
+.crm-header:after{animation-duration:.55s}
+}
+@media(max-width:750px){
+[data-testid=stMainBlockContainer]{padding:3.8rem .85rem 2rem}
+.crm-header{padding:1rem}.crm-header h1{font-size:23px}.crm-header-logo{display:none}
+[data-testid=stMain] [data-testid=stHorizontalBlock]:has(> [data-testid=stColumn] [data-testid=stMetric]){flex-wrap:wrap;gap:8px}
+[data-testid=stMain] [data-testid=stColumn]:has([data-testid=stMetric]){flex:1 1 46%;min-width:135px}
+.calendar>*{padding:4px}.calendar strong{font-size:10px}
+[data-testid=stMain] [role=tab]{padding:0 .6rem}
+}

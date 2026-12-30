@@ -1,0 +1,11 @@
+.stApp{--ink:#e4f4ff;--sub:#bcd3e3;--soft:#284459;--edge:#315166;--card:#123149;--action:#70e3ee;background:#091e2e;color:var(--ink)}
+[data-testid=stMain] :is([data-testid=stForm],details,[data-testid=stVerticalBlockBorderWrapper],.alerta-caja){background:var(--card);border-color:var(--edge)}
+[data-testid=stMain] :is(.alerta-titulo,.alerta-sub,.kanban-card-title,.kanban-card-meta,[data-testid=stWidgetLabel] p,summary,[role=radiogroup] p,[data-testid=stCheckbox] p){color:var(--ink)}
+[data-testid=stMain] :is([data-baseweb=select],[data-baseweb=input],textarea,input,[role=tab],button[kind*=secondary],[data-testid=stFileUploaderDropzone],[data-testid=stAlert],button[kind=tertiary]){color:#12354c}
+[data-testid=stMain] button[kind=tertiary]{background:#edf4f8}
+[data-testid=stMain] [data-testid=stAlert]{background:#edf4f8;border-radius:12px}
+[data-testid=stMain] [data-testid=stTabs] [role=tablist]{background:#d4e7f2}
+[data-testid=stMain] a{color:var(--action)}
+[data-testid=stMain] .crm-header p{color:#def5ff}
+.stApp [data-testid=stMain] [data-testid=stMetricLabel] p,.stApp [data-testid=stMain] [data-testid=stCaptionContainer] p,.stApp [data-testid=stMain] [data-testid=stMetricLabel] {color:#c3dbea!important}
+.stApp [data-testid=stMain] [data-testid=stCheckbox] label>div:first-child{outline:1px solid #77a2b8;border-radius:10px}

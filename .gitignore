@@ -1,0 +1,17 @@
+Datos/
+Respaldos/
+*.db*
+*.sqlite*
+*.log
+*.zip
+*.csv
+*.xlsx
+*.pem
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+secrets.toml
+.vscode/
+.idea/
+Local/crm/assets/

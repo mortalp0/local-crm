@@ -1,0 +1,56 @@
+# CRM Local
+
+CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desarrollado por Manuel Eduardo Pabón Rodrigo con Python, Streamlit, SQLite y pandas.
+
+## Por qué lo desarrollé
+
+Desarrollé este CRM como parte de mi trabajo en Solidem. En ese momento llevábamos el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
+
+Quería que cada integrante del equipo pudiera organizar esa información en su propia computadora, siguiendo el modelo comercial y el flujo de trabajo que ya usábamos. Dividí la aplicación en módulos y diseñé una interfaz más visual para que fuera fácil pasar del panorama general de las ventas al detalle de una conversación.
+
+Por ejemplo, después de enviar una cotización podemos registrar el contacto en la bitácora, actualizar la etapa de la oportunidad y programar una llamada. Cuando retomamos la cuenta, el historial nos permite reconstruir lo que hicimos y ver qué queda pendiente.
+
+Esta edición pública permite adaptar la marca y las categorías a otros negocios. Cada instalación guarda sus datos localmente. No hay sincronización automática entre equipos.
+
+## Cómo funciona
+
+El flujo empieza con una consulta o una cuenta. Desde la ficha puedes registrar contactos, abrir oportunidades, programar tareas y consultar el historial. El tablero agrupa las oportunidades por etapa y muestra el importe de cada columna. Al completar una tarea se registra la actividad en la bitácora.
+
+## Inicio rápido
+
+Desde la raíz del proyecto con Python 3.12 en Windows, ejecuta en PowerShell
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r Local/requirements.txt
+cd Local
+..\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+Abre la dirección local que indica Streamlit. Usa Ctrl+C para detener el servidor. Ejecuta siempre desde Local para cargar la configuración de red de ese directorio.
+
+## Personalización
+
+- Edita [marca.toml](marca.toml) y reinicia el servidor. El nombre aparece en la pestaña y en el encabezado. El subtítulo aparece en el menú lateral.
+- Define las categorías antes de registrar oportunidades. Cambiar la lista no renombra los registros existentes. Conserva General como categoría predeterminada.
+- Carga el logotipo en Configuración y ajusta su tamaño. Se guarda en la base local. En la misma sección puedes editar el catálogo de acciones.
+- Los importes se expresan en USD. La interfaz incluye un tema propio y un modo oscuro.
+
+## Datos y límites
+
+La primera ejecución crea Datos/crm.db sin clientes. La aplicación es para uso individual en localhost, sin autenticación ni cifrado propio. Evita sesiones simultáneas y la sincronización de archivos con la base abierta.
+
+Importación permite descargar plantillas y validar registros. Exportación genera Excel o CSV. Crea respaldos desde Configuración. Para restaurar, cierra el servidor y ejecuta `..\.venv\Scripts\python.exe respaldo.py` desde Local. Usa únicamente copias de confianza.
+
+Git excluye bases, respaldos, exportaciones y secretos locales habituales. Revisa los archivos antes de publicar cualquier cambio.
+
+## Pruebas
+
+Desde Local ejecuta `..\.venv\Scripts\python.exe -B -m unittest discover -s tests`. Las pruebas cubren integridad, contactos, agenda, edición de registros y restauración.
+
+[Historial](Docs/CHANGELOG.md) · [Desarrollo asistido](Docs/AI_DISCLOSURE.md)
+
+## Licencia
+
+[MIT](LICENSE) · © 2026 Manuel Eduardo Pabón Rodrigo
+

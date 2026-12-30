@@ -1,0 +1,3 @@
+nombre = "CRM Local"
+subtitulo = "Gestión comercial"
+categorias = ["General", "Productos", "Servicios", "Consultoría", "Suscripciones"]

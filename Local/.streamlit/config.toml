@@ -1,0 +1,16 @@
+[client]
+toolbarMode="minimal"
+showErrorDetails="none"
+[theme]
+base="light"
+primaryColor="#006D91"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#EDF4F8"
+textColor="#12354C"
+[server]
+address="127.0.0.1"
+maxUploadSize=20
+fileWatcherType="none"
+[browser]
+serverAddress="localhost"
+gatherUsageStats=false

@@ -1,0 +1,52 @@
+.stApp{background:linear-gradient(155deg,#eaf3f9,transparent 42rem),#f5f8fb}
+[data-testid=stHeader]{background:transparent;backdrop-filter:blur(12px)}
+[data-testid=stMainBlockContainer]{padding:4.3rem clamp(1rem,3vw,3.5rem) 2rem;max-width:1680px}
+section[data-testid=stSidebar]{background:radial-gradient(ellipse at 0 0,#104d69,transparent 48%),#05273e}
+[data-testid=stSidebarUserContent]{padding-top:1rem}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:.32rem}
+.crm-nav-group{color:#95c6d8;letter-spacing:.15em;padding-left:.75rem;margin-top:1rem}
+section[data-testid=stSidebar] .stButton button{justify-content:flex-start;border:1px solid transparent;border-radius:11px;min-height:42px}
+section[data-testid=stSidebar] .stButton button[kind=primary]{background:#105474;border-color:#26718a;box-shadow:inset 3px 0 #42ead8}
+section[data-testid=stSidebar] .stButton button span[data-testid=stIconMaterial]{color:#72e4e3!important}
+.crm-header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#032940 12%,#075177 72%,#087f94);border-radius:19px;padding:1.5rem 1.8rem;margin-bottom:.45rem;box-shadow:0 9px 24px #06365114}
+.crm-header:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#9eeeff66 1px,transparent 1.3px) 0 0/14px 14px;mask-image:linear-gradient(90deg,transparent 38%,black)}
+.crm-header:after{content:"";position:absolute;z-index:-1;width:390px;height:390px;right:6%;top:-170px;border-radius:42%;border:1px solid #66ead56b;box-shadow:0 0 0 17px #65fff30d,0 0 0 38px #65fff310,0 0 0 65px #65fff30c}
+.crm-header h1{font-size:clamp(1.45rem,2.2vw,2rem);letter-spacing:-.032em;padding:0;line-height:1.22}
+.crm-header p{color:#d2ebf6;line-height:1.45;margin-top:.4rem}
+.crm-header-logo{padding:10px 15px;border-radius:12px}
+.crm-header-logo img{height:36px;object-fit:contain}
+.crm-eyebrow{font-size:.67rem;letter-spacing:.19em;color:#69f2df;font-weight:700;margin-bottom:.55rem}
+div[data-testid=stMetric],[data-testid=stForm],.alerta-caja,[data-testid=stExpander] details,[data-testid=stVerticalBlockBorderWrapper]:has(>div>[data-testid=stVerticalBlock] .kanban-card-title){background:white;border-radius:15px;box-shadow:0 4px 16px #12395108}
+div[data-testid=stMetric]{position:relative;border:1px solid #dae7ee;padding:1.15rem;min-height:118px}
+div[data-testid=stMetric]:before{content:"";position:absolute;top:0;left:18px;width:38px;height:3px;background:linear-gradient(90deg,#0082b7,#24d0bf);border-radius:0 0 6px 6px}
+div[data-testid=stMetricLabel] p{color:#486678}
+div[data-testid=stMetricValue]{font-size:clamp(1.2rem,1.8vw,1.9rem);font-weight:700;letter-spacing:-.035em}
+div[data-testid=stMetricValue]>div{white-space:normal;overflow-wrap:anywhere}
+[data-testid=stForm],[data-testid=stExpander] details{border:1px solid #dae6ed}
+[data-testid=stForm]{padding:1.3rem}
+[data-testid=stMain] :is(.stButton,.stDownloadButton,.stFormSubmitButton) button{border-radius:10px;font-weight:600}
+[data-testid=stMain] button[kind*=primary]{background:#00698e;border-color:#00698e;box-shadow:0 3px 7px #00698e20}
+[data-testid=stTabs] [role=tablist]{gap:.4rem;padding:4px;background:#e4edf4;border-radius:12px}
+[data-testid=stTabs] [role=tab]{padding:0 1rem;border-radius:9px;color:#375a70}
+[data-testid=stTabs] [role=tab][aria-selected=true]{background:white;color:#005d82;box-shadow:0 2px 5px #00284115}
+[data-baseweb=tab-highlight],[data-baseweb=tab-border]{display:none}
+.kanban-col-header{border-radius:12px;padding:.8rem .4rem}
+.kanban-chip{background:#ddf6f8;color:#006174}
+.alerta-caja{padding:.9rem 1rem;border-left-width:4px}
+.alerta-vencida{background:#fff6f5}.alerta-hoy{background:#fffbef}
+[data-testid=stMain] :is(h2,h3){letter-spacing:-.025em;color:#07354e}
+@media(max-width:700px){.crm-header{padding:1.15rem;align-items:flex-start;flex-direction:column}.crm-header-logo img{height:26px}.crm-header-logo{padding:6px 10px}div[data-testid=stMetric]{min-height:0;padding:.85rem}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes enterCRM{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes arcCRM{from{transform:rotate(-28deg)}to{transform:rotate(0)}}
+.crm-header,.alerta-caja,div[data-testid=stMetric],.kanban-col-header{animation:enterCRM .36s ease-out backwards}
+.crm-header:after{animation:arcCRM 1.6s ease-out}
+[data-testid=stColumn]:nth-child(2) [data-testid=stMetric]{animation-delay:55ms}
+[data-testid=stColumn]:nth-child(3) [data-testid=stMetric]{animation-delay:110ms}
+[data-testid=stColumn]:nth-child(n+4) [data-testid=stMetric]{animation-delay:165ms}
+.stButton button,.stDownloadButton button,.stFormSubmitButton button,[role=tab],div[data-testid=stMetric],.alerta-caja{transition:transform .18s,background-color .18s,box-shadow .18s,border-color .18s}
+@media(hover:hover){div[data-testid=stMetric]:hover,.alerta-caja:hover{transform:translateY(-3px);box-shadow:0 10px 23px #06395014}
+.stButton button:enabled:hover,.stDownloadButton button:enabled:hover{transform:translateY(-1px);box-shadow:0 5px 12px #052b401c}
+section[data-testid=stSidebar] .stButton button:enabled:hover{transform:translateX(3px)}}
+.stButton button:enabled:active{transform:scale(.98)}
+}
