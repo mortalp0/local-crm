@@ -73,8 +73,12 @@ Descarga el libro completo de Excel o elige las columnas que necesitas y revisa 
 
 ## Evolución del proyecto
 
+[Del Excel al primer diseño del CRM](Docs/ORIGENES.md) cuenta cómo pasé de registrar visitas y prospectos a plantear una agenda vinculada con cada proyecto. Las dos primeras filas resumen solicitudes recuperadas de notas de desarrollo con Claude. El historial de cambios disponible empieza en v2.4.
+
 | Etapa | Qué cambió |
 |---|---|
+| v1.0 · propuesta | Planteé un MVP en un solo archivo con cuentas, oportunidades, bitácora, indicadores y exportación CSV. |
+| v2.0 · propuesta | Pedí un tablero Kanban, filtros por línea de negocio y alertas de tareas vencidas o para hoy. |
 | v2.4–v2.10 | Pasé de una primera aplicación funcional a separar cuentas y contactos, modularizar el código y validar las importaciones. |
 | v3.0–v3.1.1 | Reorganicé el tablero por etapas y conecté las tareas con la bitácora para evitar registros duplicados. |
 | v3.2.0–v3.7.2 | Incorporé el contacto y proyecto de cada seguimiento, consultas sin identificar, clasificación de actividades y navegación continua por el directorio. |

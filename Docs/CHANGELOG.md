@@ -1,5 +1,9 @@
 # Historial de CRM Local
 
+[Antecedentes de v1.0 y v2.0](ORIGENES.md) · [Esquema actual](ARCHITECTURE.md#esquema-sqlite-de-v390)
+
+Las fechas de las dos primeras propuestas no se conservaron. El registro de cambios empieza en v2.4 como versión base. La primera entrada fechada es v2.5, del 9 de diciembre de 2026.
+
 ## v3.9.0 · 30 diciembre 2026
 
 - Demo web con seis módulos, una cartera sintética y cambios en memoria por pestaña. El botón Reiniciar restaura la muestra.

@@ -43,3 +43,38 @@ Una cuenta puede tener varios contactos y proyectos. Una tarea puede referirse a
 El pronóstico suma el importe de cada oportunidad abierta multiplicado por su probabilidad. La muestra arranca con USD 78,850 en 12 oportunidades abiertas, USD 38,335 ponderados y USD 11,900 ganados. Al cambiar de etapa se aplica la probabilidad sugerida de la etapa de destino.
 
 Para probar la demo en desarrollo, ejecuta `python -m http.server 8000 --bind 127.0.0.1 --directory demo` desde la raíz y abre [localhost:8000](http://localhost:8000). GitHub Pages está configurado para publicar únicamente el contenido de `demo/` desde la raíz de la rama `gh-pages`. Actualizar `main` por sí solo no actualiza esa rama.
+
+## Esquema SQLite de v3.9.0
+
+El punto de entrada delega la creación y la actualización de las tablas en [core.init_db](../Local/crm/core.py). Esta lista refleja las columnas obtenidas con `PRAGMA table_info` después de inicializar una base vacía. Incluye los campos añadidos durante las migraciones.
+
+| Tabla | Columnas |
+|---|---|
+| `clientes` | `id`, `nombre_empresa`, `tipo`, `creado_en`, `origen_lead` |
+| `contactos` | `id`, `cliente_id`, `nombre`, `puesto`, `email`, `telefono`, `principal`, `creado_en` |
+| `oportunidades` | `id`, `cliente_id`, `proyecto`, `categoria_ti`, `etapa`, `monto`, `probabilidad`, `fecha_cierre`, `creado_en`, `actualizado_en`, `contacto_id`, `trimestre_cierre` |
+| `tareas` | `id`, `cliente_id`, `tarea`, `fecha_limite`, `estado`, `prioridad`, `creado_en`, `actualizado_en`, `contacto_id`, `oportunidad_id` |
+| `actividades` | `id`, `fecha`, `cliente_id`, `accion_id`, `notas`, `creado_en`, `actualizado_en`, `contacto_id`, `oportunidad_id`, `origen_consulta`, `referencia`, `categoria` |
+| `tarea_actividad` | `tarea_id`, `actividad_id` |
+| `catalogo_acciones` | `id`, `nombre`, `activa`, `orden`, `creado_en` |
+| `configuracion` | `clave`, `valor`, `binario`, `actualizado_en` |
+
+```mermaid
+erDiagram
+    clientes ||--o{ contactos : agrupa
+    clientes ||--o{ oportunidades : tiene
+    clientes ||--o{ tareas : requiere
+    clientes o|--o{ actividades : registra
+    contactos o|--o{ oportunidades : participa
+    contactos o|--o{ tareas : recibe
+    contactos o|--o{ actividades : participa
+    oportunidades o|--o{ tareas : contextualiza
+    oportunidades o|--o{ actividades : contextualiza
+    catalogo_acciones ||--o{ actividades : clasifica
+    tareas ||--o| tarea_actividad : origina
+    actividades ||--o| tarea_actividad : enlaza
+```
+
+La tabla de configuración es independiente. En `tarea_actividad`, la clave primaria sobre la tarea y la unicidad de la actividad impiden que la misma tarea tenga dos registros de finalización vinculados.
+
+[Comparar con las tres tablas propuestas en v1.0](ORIGENES.md)
