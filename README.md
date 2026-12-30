@@ -1,6 +1,13 @@
 # CRM Local · v3.9.0
 
-CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desarrollado por Manuel Eduardo Pabón Rodrigo con Python, Streamlit, SQLite y pandas.
+*Proyecto de Manuel Eduardo Pabón Rodrigo*
+
+Desarrollé este CRM en Solidem y lo uso en mi flujo de trabajo personal para gestionar cuentas, oportunidades y seguimientos. **La versión que utilizo es de uso exclusivo de Solidem** y opera con una base de datos real de clientes.
+
+En GitHub comparto dos formas de conocer el proyecto. La implementación interna y la base de clientes de Solidem permanecen privadas.
+
+- **Versión general de marca blanca**. Se instala en tu equipo, inicia con una base vacía y permite adaptar la marca y las categorías a tu negocio.
+- **Demo interactiva**. Permite probar los flujos principales en el navegador con los mismos datos ficticios de las capturas.
 
 **[Probar la demo interactiva →](https://rawcdn.githack.com/mortalp0/local-crm/00876ed5c6d20ebd2182f81946eb94b99fed0393/index.html)** · [Decisiones de diseño](Docs/DECISIONS.md) · [Historial de versiones](Docs/CHANGELOG.md)
 
@@ -14,13 +21,13 @@ La demo abre en el navegador sin cuenta ni instalación. Si raw.githack muestra 
 
 ## Por qué lo desarrollé
 
-Desarrollé este CRM durante mi trabajo en Solidem. En un principio llevaba el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
+En Solidem llevábamos el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Al retomar una cuenta, necesitaba poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué me tocaba hacer después?
 
 Quería organizar la información en mi propia computadora, siguiendo el modelo comercial y el flujo de trabajo que me enseñaron. Dividí la aplicación en módulos y diseñé una interfaz más visual para que fuera fácil pasar del panorama general de las ventas al detalle de una conversación.
 
-Por ejemplo, después de enviar una cotización podemos registrar el contacto en la bitácora, actualizar la etapa de la oportunidad y programar una llamada. Cuando retomamos la cuenta, el historial nos permite reconstruir lo que hicimos y ver qué queda pendiente.
+Por ejemplo, después de enviar una cotización, registro en la bitácora con quién hablé, actualizo la etapa de la oportunidad y programo una llamada. Cuando retomo la cuenta, puedo consultar lo acordado y ver qué sigue.
 
-Esta edición pública permite adaptar la marca y las categorías a otros negocios. Cada instalación guarda sus datos localmente. No hay sincronización automática entre equipos.
+La aplicación local está desarrollada en Python con Streamlit, SQLite y pandas. Cada instalación guarda sus datos en el equipo, sin sincronización automática entre computadoras.
 
 ## Recorrido por el CRM
 

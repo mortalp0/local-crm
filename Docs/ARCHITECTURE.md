@@ -2,7 +2,9 @@
 
 [README](../README.md) · [Decisiones](DECISIONS.md) · [Historial](CHANGELOG.md)
 
-## Dos formas de explorar el proyecto
+## Alcance de la edición pública
+
+La implementación de uso exclusivo de Solidem forma parte de mi flujo de trabajo personal y opera con la base de clientes de la empresa. Esa instalación y sus registros permanecen privados. La arquitectura descrita aquí corresponde a las dos variantes que comparto en GitHub. Ninguna se conecta a la base interna de Solidem.
 
 | | Aplicación local | [Demo web](https://rawcdn.githack.com/mortalp0/local-crm/00876ed5c6d20ebd2182f81946eb94b99fed0393/index.html) |
 |---|---|---|
