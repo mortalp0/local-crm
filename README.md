@@ -8,9 +8,9 @@ CRM de marca blanca en español para gestionar ventas desde un solo equipo. Desa
 
 ## Por qué lo desarrollé
 
-Desarrollé este CRM como parte de mi trabajo en Solidem. En ese momento llevábamos el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
+Desarrollé este CRM durante mi trabajo en Solidem. En un principio llevába el seguimiento comercial en una hoja de Excel y no contábamos con un CRM. Para retomar una cuenta necesitábamos poder responder tres preguntas en un mismo lugar. ¿Qué habíamos acordado con el cliente? ¿En qué etapa estaba la oportunidad? ¿Qué nos tocaba hacer después?
 
-Quería que cada integrante del equipo pudiera organizar esa información en su propia computadora, siguiendo el modelo comercial y el flujo de trabajo que ya usábamos. Dividí la aplicación en módulos y diseñé una interfaz más visual para que fuera fácil pasar del panorama general de las ventas al detalle de una conversación.
+Quería organizar la información en mi propia computadora, siguiendo el modelo comercial y el flujo de trabajo que me enseñaron. Dividí la aplicación en módulos y diseñé una interfaz más visual para que fuera fácil pasar del panorama general de las ventas al detalle de una conversación.
 
 Por ejemplo, después de enviar una cotización podemos registrar el contacto en la bitácora, actualizar la etapa de la oportunidad y programar una llamada. Cuando retomamos la cuenta, el historial nos permite reconstruir lo que hicimos y ver qué queda pendiente.
 
