@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Prueba CRM Local con una cartera ficticia. Gestiona oportunidades, clientes y seguimientos en tu navegador.">
+<title>CRM Local · Demo interactiva</title>
+<link rel="stylesheet" href="style.css">
+<aside>
+  <header><b>CRM Local</b> <small>DEMO</small></header>
+  <nav aria-label="Módulos"></nav>
+  <footer>Manuel Eduardo Pabón Rodrigo<br><a href="https://github.com/mortalp0/local-crm">Ver proyecto en GitHub ↗</a></footer>
+</aside>
+<main>
+  <div class="bar"><span>Datos ficticios · 30 dic 2026 · Al recargar se reinicia la demo. Usa solo datos de prueba.</span><button id="reset">Reiniciar</button></div>
+  <section id="hero"><div><h1>CRM Local</h1><div id="hint">Cargando la cartera…</div></div><div id="cta"></div></section>
+  <section id="metrics"></section>
+  <div class="bar filters"><input type="search" id="query" placeholder="Buscar en este módulo…" aria-label="Buscar en este módulo"><div id="tools"></div></div>
+  <section id="content"></section>
+</main>
+<dialog><form><h2></h2><div id="fields"></div><div class="bar"><button type="button" id="cancel">Cancelar</button><button class="primary" type="submit">Guardar</button></div></form></dialog>
+<div role="status" id="toast" hidden></div>
+<script src="app.js" defer></script>
+</html>

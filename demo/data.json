@@ -1,0 +1,790 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "company": "Bruma Estudio",
+      "person": "Ana Solís",
+      "email": "contacto1@example.com",
+      "type": "Prospecto",
+      "origin": "Redes sociales"
+    },
+    {
+      "id": 2,
+      "company": "Casa Almendra",
+      "person": "Luis Prado",
+      "email": "contacto2@example.com",
+      "type": "Cliente",
+      "origin": "Formulario web"
+    },
+    {
+      "id": 3,
+      "company": "Delta Jardines",
+      "person": "Inés Mora",
+      "email": "contacto3@example.com",
+      "type": "Aliado",
+      "origin": "Visita presencial"
+    },
+    {
+      "id": 4,
+      "company": "Faro Textil",
+      "person": "Max León",
+      "email": "contacto4@example.com",
+      "type": "Cliente",
+      "origin": "Referido"
+    },
+    {
+      "id": 5,
+      "company": "Lago Cobalto",
+      "person": "Eva Pardo",
+      "email": "contacto5@example.com",
+      "type": "Prospecto",
+      "origin": "Redes sociales"
+    },
+    {
+      "id": 6,
+      "company": "Nube Taller",
+      "person": "Raúl Díaz",
+      "email": "contacto6@example.com",
+      "type": "Cliente",
+      "origin": "Formulario web"
+    },
+    {
+      "id": 7,
+      "company": "Orilla Café",
+      "person": "Sara Vidal",
+      "email": "contacto7@example.com",
+      "type": "Aliado",
+      "origin": "Visita presencial"
+    },
+    {
+      "id": 8,
+      "company": "Punto Laurel",
+      "person": "Julia Ríos",
+      "email": "contacto8@example.com",
+      "type": "Cliente",
+      "origin": "Referido"
+    },
+    {
+      "id": 9,
+      "company": "Río Ámbar",
+      "person": "Iris Cruz",
+      "email": "contacto9@example.com",
+      "type": "Prospecto",
+      "origin": "Redes sociales"
+    },
+    {
+      "id": 10,
+      "company": "Senda Editorial",
+      "person": "Leo Gil",
+      "email": "contacto10@example.com",
+      "type": "Cliente",
+      "origin": "Formulario web"
+    },
+    {
+      "id": 11,
+      "company": "Taller Aliso",
+      "person": "Mar Alba",
+      "email": "contacto11@example.com",
+      "type": "Aliado",
+      "origin": "Visita presencial"
+    },
+    {
+      "id": 12,
+      "company": "Valle Índigo",
+      "person": "Hugo Luna",
+      "email": "contacto12@example.com",
+      "type": "Cliente",
+      "origin": "Referido"
+    },
+    {
+      "id": 13,
+      "company": "Viento Tinta",
+      "person": "Lía Cano",
+      "email": "contacto13@example.com",
+      "type": "Prospecto",
+      "origin": "Redes sociales"
+    },
+    {
+      "id": 14,
+      "company": "Zafiro Norte",
+      "person": "Luz Sáenz",
+      "email": "contacto14@example.com",
+      "type": "Cliente",
+      "origin": "Formulario web"
+    }
+  ],
+  "deals": [
+    {
+      "id": 1,
+      "account": 1,
+      "title": "Taller de marca",
+      "category": "Productos",
+      "stage": "Prospección",
+      "amount": 3200.0,
+      "prob": 10,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 2,
+      "account": 2,
+      "title": "Apertura de sucursal",
+      "category": "Servicios",
+      "stage": "Diagnóstico",
+      "amount": 8750.0,
+      "prob": 30,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 3,
+      "account": 3,
+      "title": "Plan de mantenimiento",
+      "category": "Consultoría",
+      "stage": "Cotización",
+      "amount": 4500.0,
+      "prob": 50,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 4,
+      "account": 4,
+      "title": "Colección de verano",
+      "category": "Suscripciones",
+      "stage": "Negociación",
+      "amount": 12600.0,
+      "prob": 75,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 5,
+      "account": 5,
+      "title": "Diseño de catálogo",
+      "category": "Productos",
+      "stage": "Prospección",
+      "amount": 6100.0,
+      "prob": 10,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 6,
+      "account": 6,
+      "title": "Formación de equipos",
+      "category": "Servicios",
+      "stage": "Diagnóstico",
+      "amount": 3900.0,
+      "prob": 30,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 7,
+      "account": 7,
+      "title": "Programa de lealtad",
+      "category": "Consultoría",
+      "stage": "Cotización",
+      "amount": 7600.0,
+      "prob": 50,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 8,
+      "account": 8,
+      "title": "Servicio anual",
+      "category": "Suscripciones",
+      "stage": "Negociación",
+      "amount": 9400.0,
+      "prob": 75,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 9,
+      "account": 9,
+      "title": "Auditoría comercial",
+      "category": "Productos",
+      "stage": "Prospección",
+      "amount": 2400.0,
+      "prob": 10,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 10,
+      "account": 10,
+      "title": "Distribución regional",
+      "category": "Servicios",
+      "stage": "Diagnóstico",
+      "amount": 5400.0,
+      "prob": 30,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 11,
+      "account": 11,
+      "title": "Línea de mobiliario",
+      "category": "Consultoría",
+      "stage": "Cotización",
+      "amount": 8200.0,
+      "prob": 50,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 12,
+      "account": 12,
+      "title": "Renovación anual",
+      "category": "Suscripciones",
+      "stage": "Negociación",
+      "amount": 6800.0,
+      "prob": 75,
+      "quarter": "2027-Q1"
+    },
+    {
+      "id": 13,
+      "account": 13,
+      "title": "Tienda digital",
+      "category": "Productos",
+      "stage": "Ganada",
+      "amount": 4800.0,
+      "prob": 100,
+      "quarter": "2026-Q4"
+    },
+    {
+      "id": 14,
+      "account": 14,
+      "title": "Plan de expansión",
+      "category": "Servicios",
+      "stage": "Ganada",
+      "amount": 7100.0,
+      "prob": 100,
+      "quarter": "2026-Q4"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "account": 1,
+      "deal": 1,
+      "title": "Preparar propuesta",
+      "day": "2026-12-30",
+      "priority": "Alta"
+    },
+    {
+      "id": 2,
+      "account": 2,
+      "deal": 2,
+      "title": "Confirmar visita",
+      "day": "2026-12-30",
+      "priority": "Media"
+    },
+    {
+      "id": 3,
+      "account": 3,
+      "deal": 3,
+      "title": "Enviar cotización",
+      "day": "2026-12-31",
+      "priority": "Baja"
+    },
+    {
+      "id": 4,
+      "account": 4,
+      "deal": 4,
+      "title": "Revisar contrato",
+      "day": "2027-01-01",
+      "priority": "Alta"
+    },
+    {
+      "id": 5,
+      "account": 5,
+      "deal": 5,
+      "title": "Solicitar bocetos",
+      "day": "2027-01-03",
+      "priority": "Media"
+    },
+    {
+      "id": 6,
+      "account": 6,
+      "deal": 6,
+      "title": "Agendar taller",
+      "day": "2027-01-04",
+      "priority": "Baja"
+    },
+    {
+      "id": 7,
+      "account": 7,
+      "deal": 7,
+      "title": "Validar presupuesto",
+      "day": "2027-01-05",
+      "priority": "Alta"
+    },
+    {
+      "id": 8,
+      "account": 8,
+      "deal": 8,
+      "title": "Confirmar entrega",
+      "day": "2027-01-06",
+      "priority": "Media"
+    },
+    {
+      "id": 9,
+      "account": 9,
+      "deal": 9,
+      "title": "Definir alcance",
+      "day": "2026-12-29",
+      "priority": "Baja"
+    },
+    {
+      "id": 10,
+      "account": 10,
+      "deal": 10,
+      "title": "Enviar calendario",
+      "day": "2026-12-29",
+      "priority": "Alta"
+    }
+  ],
+  "logs": [
+    {
+      "id": 1,
+      "account": 1,
+      "deal": 1,
+      "day": "2026-12-30",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 2,
+      "account": 1,
+      "deal": 1,
+      "day": "2026-12-26",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 3,
+      "account": 1,
+      "deal": 1,
+      "day": "2026-12-15",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 4,
+      "account": 1,
+      "deal": 1,
+      "day": "2026-11-27",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 5,
+      "account": 2,
+      "deal": 2,
+      "day": "2026-12-30",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 6,
+      "account": 2,
+      "deal": 2,
+      "day": "2026-12-25",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 7,
+      "account": 2,
+      "deal": 2,
+      "day": "2026-12-14",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 8,
+      "account": 2,
+      "deal": 2,
+      "day": "2026-11-26",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 9,
+      "account": 3,
+      "deal": 3,
+      "day": "2026-12-30",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 10,
+      "account": 3,
+      "deal": 3,
+      "day": "2026-12-24",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 11,
+      "account": 3,
+      "deal": 3,
+      "day": "2026-12-13",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 12,
+      "account": 3,
+      "deal": 3,
+      "day": "2026-11-25",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 13,
+      "account": 4,
+      "deal": 4,
+      "day": "2026-12-30",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 14,
+      "account": 4,
+      "deal": 4,
+      "day": "2026-12-23",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 15,
+      "account": 4,
+      "deal": 4,
+      "day": "2026-12-12",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 16,
+      "account": 4,
+      "deal": 4,
+      "day": "2026-11-24",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 17,
+      "account": 5,
+      "deal": 5,
+      "day": "2026-12-29",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 18,
+      "account": 5,
+      "deal": 5,
+      "day": "2026-12-22",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 19,
+      "account": 5,
+      "deal": 5,
+      "day": "2026-12-11",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 20,
+      "account": 5,
+      "deal": 5,
+      "day": "2026-11-23",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 21,
+      "account": 6,
+      "deal": 6,
+      "day": "2026-12-29",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 22,
+      "account": 6,
+      "deal": 6,
+      "day": "2026-12-21",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 23,
+      "account": 6,
+      "deal": 6,
+      "day": "2026-12-10",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 24,
+      "account": 6,
+      "deal": 6,
+      "day": "2026-11-22",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 25,
+      "account": 7,
+      "deal": 7,
+      "day": "2026-12-29",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 26,
+      "account": 7,
+      "deal": 7,
+      "day": "2026-12-20",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 27,
+      "account": 7,
+      "deal": 7,
+      "day": "2026-12-09",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 28,
+      "account": 7,
+      "deal": 7,
+      "day": "2026-11-21",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 29,
+      "account": 8,
+      "deal": 8,
+      "day": "2026-12-29",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 30,
+      "account": 8,
+      "deal": 8,
+      "day": "2026-12-19",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 31,
+      "account": 8,
+      "deal": 8,
+      "day": "2026-12-08",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 32,
+      "account": 8,
+      "deal": 8,
+      "day": "2026-11-20",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 33,
+      "account": 9,
+      "deal": 9,
+      "day": "2026-12-28",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 34,
+      "account": 9,
+      "deal": 9,
+      "day": "2026-12-18",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 35,
+      "account": 9,
+      "deal": 9,
+      "day": "2026-12-07",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 36,
+      "account": 9,
+      "deal": 9,
+      "day": "2026-11-19",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 37,
+      "account": 10,
+      "deal": 10,
+      "day": "2026-12-28",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 38,
+      "account": 10,
+      "deal": 10,
+      "day": "2026-12-17",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 39,
+      "account": 10,
+      "deal": 10,
+      "day": "2026-12-06",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 40,
+      "account": 10,
+      "deal": 10,
+      "day": "2026-11-18",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 41,
+      "account": 11,
+      "deal": 11,
+      "day": "2026-12-28",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 42,
+      "account": 11,
+      "deal": 11,
+      "day": "2026-12-16",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 43,
+      "account": 11,
+      "deal": 11,
+      "day": "2026-12-05",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 44,
+      "account": 11,
+      "deal": 11,
+      "day": "2026-11-17",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 45,
+      "account": 12,
+      "deal": 12,
+      "day": "2026-12-28",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    },
+    {
+      "id": 46,
+      "account": 12,
+      "deal": 12,
+      "day": "2026-12-15",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 47,
+      "account": 12,
+      "deal": 12,
+      "day": "2026-12-04",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 48,
+      "account": 12,
+      "deal": 12,
+      "day": "2026-11-16",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 49,
+      "account": 13,
+      "deal": 13,
+      "day": "2026-12-27",
+      "action": "Correo electrónico",
+      "note": "Envié la cotización para revisión."
+    },
+    {
+      "id": 50,
+      "account": 13,
+      "deal": 13,
+      "day": "2026-12-14",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 51,
+      "account": 13,
+      "deal": 13,
+      "day": "2026-12-03",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 52,
+      "account": 13,
+      "deal": 13,
+      "day": "2026-11-15",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 53,
+      "account": 14,
+      "deal": 14,
+      "day": "2026-12-27",
+      "action": "Visita",
+      "note": "Recorrimos las instalaciones con el equipo."
+    },
+    {
+      "id": 54,
+      "account": 14,
+      "deal": 14,
+      "day": "2026-12-13",
+      "action": "Seguimiento",
+      "note": "Seguimiento de la propuesta comercial."
+    },
+    {
+      "id": 55,
+      "account": 14,
+      "deal": 14,
+      "day": "2026-12-02",
+      "action": "Reunión",
+      "note": "Revisamos los objetivos del proyecto."
+    },
+    {
+      "id": 56,
+      "account": 14,
+      "deal": 14,
+      "day": "2026-11-14",
+      "action": "Llamada",
+      "note": "Confirmamos la fecha de la próxima reunión."
+    }
+  ]
+}
